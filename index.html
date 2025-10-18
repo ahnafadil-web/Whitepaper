@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DM Coin - Decentralized Financial & Metaverse Ecosystem</title>
+    <style>
+        /* Base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header styles */
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+            padding: 2rem 0;
+            border-bottom: 1px solid #334155;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo img {
+            height: 60px;
+            width: auto;
+        }
+        
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: linear-gradient(to right, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .tagline {
+            font-size: 1rem;
+            color: #94a3b8;
+            margin-top: 5px;
+        }
+        
+        /* Hero section */
+        .hero {
+            padding: 4rem 0;
+            text-align: center;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(to right, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            color: #cbd5e1;
+        }
+        
+        .version {
+            display: inline-block;
+            background-color: #1e40af;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+        
+        /* Content sections */
+        .content-section {
+            padding: 3rem 0;
+            border-bottom: 1px solid #334155;
+        }
+        
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #60a5fa;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section-title::before {
+            content: "";
+            display: block;
+            width: 5px;
+            height: 30px;
+            background: linear-gradient(to bottom, #3b82f6, #8b5cf6);
+            border-radius: 5px;
+        }
+        
+        .section-content {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+        }
+        
+        .section-content p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .section-content ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .section-content li {
+            margin-bottom: 0.8rem;
+        }
+        
+        /* Two-column layout for specific sections */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+        
+        /* Blockchain section */
+        .blockchain-section {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+        
+        /* Utility section */
+        .utility-section {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+        
+        .utility-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .utility-card {
+            background-color: #1e293b;
+            border-radius: 10px;
+            padding: 1.5rem;
+            border-left: 4px solid #3b82f6;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .utility-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .utility-card h3 {
+            color: #60a5fa;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        /* Vision section */
+        .vision-section {
+            text-align: center;
+            background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+        }
+        
+        .vision-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+        }
+        
+        /* Footer */
+        footer {
+            padding: 3rem 0;
+            text-align: center;
+            background-color: #0f172a;
+            color: #94a3b8;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-links a {
+            color: #60a5fa;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #a78bfa;
+        }
+        
+        .copyright {
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+            
+            .utility-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                <div>
+                        <div class="logo-text">DM Coin</div>
+                        <div class="tagline">Decentralized Financial & Metaverse Ecosystem</div>
+                    </div>
+                </div>
+                <div class="version">Version 1.0 - October 2025</div>
+            </div>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="container">
+            <h1>A Decentralized Financial & Metaverse Ecosystem</h1>
+            <p>DM Coin is a decentralized digital currency built on the Solana blockchain, designed to power a fast, scalable, and community-driven economy.</p>
+            <div class="version">Built on Solana Blockchain</div>
+        </div>
+    </section>
+    
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Abstract</h2>
+            <div class="section-content">
+                <p>DM Coin is a decentralized digital currency built on the Solana blockchain, designed to power a fast, scalable, and community-driven economy. It connects the decentralized finance (DeFi) world with real-world utility, enabling seamless transactions, governance, and value exchange in both digital and physical spaces.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Introduction</h2>
+            <div class="section-content">
+                <p>DM Coin represents a new generation of digital assets focused on accessibility, speed, and sustainability. Built for a global audience but inspired by regional innovation, it aims to redefine how people interact with financial systems and virtual economies through blockchain technology.</p>
+                <p>The project's mission is to create a stable, user-oriented currency that can operate efficiently across both online ecosystems and real-world markets.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section blockchain-section">
+        <div class="container">
+            <h2 class="section-title">Blockchain Infrastructure</h2>
+            <div class="section-content">
+                <p>DM Coin operates natively on the Solana blockchain — known for its high transaction speed, minimal gas fees, and robust scalability. This infrastructure enables instant settlement, transparent ledger tracking, and low-cost financial interactions suitable for both individual and enterprise use.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section">
+        <div class="container two-column">
+            <div>
+                <h2 class="section-title">Transaction System</h2>
+                <div class="section-content">
+                    <p>Each transaction is cryptographically signed and validated through decentralized validators within the Solana network. The system ensures immutability, preventing double-spending or manipulation, and records all activity transparently on-chain.</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="section-title">Consensus Mechanism</h2>
+                <div class="section-content">
+                    <p>DM Coin uses Solana's hybrid Proof-of-Stake and Proof-of-History consensus model to maintain security, fairness, and efficiency. Validators confirm transactions and are rewarded through staking incentives, aligning the network's growth with community participation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section utility-section">
+        <div class="container">
+            <h2 class="section-title">Token Utility</h2>
+            <div class="section-content">
+                <p>DM Coin serves multiple functions within its ecosystem:</p>
+            </div>
+            <div class="utility-grid">
+                <div class="utility-card">
+                    <h3>DeFi Operations</h3>
+                    <p>Staking, yield farming, liquidity pools, and cross-platform payments.</p>
+                </div>
+                <div class="utility-card">
+                    <h3>Metaverse Integration</h3>
+                    <p>Virtual asset purchases, in-game payments, and NFT marketplace support.</p>
+                </div>
+                <div class="utility-card">
+                    <h3>Governance</h3>
+                    <p>Holders can propose and vote on ecosystem decisions via decentralized DAO structure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section">
+        <div class="container two-column">
+            <div>
+                <h2 class="section-title">Network and Nodes</h2>
+                <div class="section-content">
+                    <p>The DM Coin network consists of distributed nodes that maintain synchronization with the Solana ledger. This structure ensures decentralized control, rapid verification, and protection against single-point failures.</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="section-title">Security Model</h2>
+                <div class="section-content">
+                    <p>Security is ensured through encryption, validator verification, and decentralized governance oversight. Every transaction and contract is verifiable on-chain, ensuring full transparency for all participants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Economic Model</h2>
+            <div class="section-content">
+                <p>The DM ecosystem follows a deflationary token model with periodic burns and limited supply issuance. Staking rewards, validator incentives, and DAO funding are designed to maintain long-term balance and token value growth.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Governance</h2>
+            <div class="section-content">
+                <p>Governance within the DM ecosystem is fully decentralized. Token holders can vote on proposals, allocate community funds, and determine the direction of development through smart-contract-based DAO operations.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Ecosystem Expansion</h2>
+            <div class="section-content">
+                <p>Beyond DeFi and virtual applications, DM Coin will gradually expand its ecosystem into real-world commerce, including retail outlets and e-commerce integrations across South Asia — connecting digital currency with practical use in everyday life.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section vision-section">
+        <div class="container">
+            <h2 class="section-title">Vision</h2>
+            <div class="vision-content">
+                <p>The long-term vision of DM Coin is to build an interconnected financial layer where users can transact, create, and govern without centralized restrictions. It strives to empower individuals and communities through open access, transparency, and technological innovation.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Conclusion</h2>
+            <div class="section-content">
+                <p>DM Coin sets a foundation for a decentralized future where finance, metaverse, and real-world economies merge under one unified digital standard. Built on Solana and powered by its community, DM Coin represents a bridge between innovation and adoption — a currency designed for both the virtual and tangible worlds.</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+           
+            <div class="copyright">
+                &copy; 2025 DM Coin. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
